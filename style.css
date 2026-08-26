@@ -1,0 +1,640 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+a {
+  text-decoration: none;   /* Quita el subrayado */
+  color: #333;
+}
+
+.header-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.DSAIMONT{
+    display: flex;
+    font-size: 30px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    margin-top: 20px;
+    margin: 0;
+    margin-left: 150px;
+}
+
+.iconos {
+    display: flex;
+    gap: 20px; /* Espacio entre los iconos */
+    justify-content: flex-end; /* Alinea los iconos a la derecha */
+    padding: 10px;
+
+    }
+
+.iconos a img {
+  width: 24px;   /* tamaño uniforme */
+  height: 24px;
+}
+
+.top-bar {
+  color: #cec4c4;
+  background-color: #2a2a2a;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.navegacion-principal{
+  background-color: #fff;
+  color: #333;
+  display: flex;
+  justify-content: center; 
+  gap: 20px; /* separa los elementos */
+  padding: 10px 0;
+
+}
+
+.Hero {
+  position: relative;
+  width: auto;
+  height: 85vh;
+  margin: 20px;
+  overflow: hidden;
+  border-radius: 30px;
+}
+
+.Hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* ajusta la imagen sin deformarla */
+  display: flex;
+}
+
+.hero-text {
+  position: absolute;       /* se coloca encima de la imagen */
+  top: 70%;                 /* lo baja a la mitad */
+  left: 20%;                /* lo mueve al centro horizontal */
+  transform: translate(-50%, -50%); /* centra exacto */
+  text-align: center;
+  color: white;             /* texto claro para contraste */
+}
+
+.btn-hero {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #333;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Quita el display: grid de aquí, déjalo como un bloque normal */
+.categorias-destacadas {
+  width: 100%;
+  padding: 20px 0;
+}
+
+/* El título ahora sí quedará arriba centrado ocuparás todo el ancho */
+.categorias-destacadas h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* El grid se encarga ÚNICAMENTE de acomodar las tarjetas */
+.grid-categorias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  justify-items: center;
+  max-width: 1000px;
+  margin: 0 auto; /* Centra el contenedor completo */
+}
+
+.card-categoria {
+  display: block; /* Importante para que tome dimensiones correctamente */
+  text-decoration: none; /* Le quita el subrayado a todo el texto */
+  color: inherit; /* Mantiene el color predeterminado del texto (negro/gris) */
+  
+  /* Mantienes el resto de tus propiedades */
+  width: 100%;
+  max-width: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding-bottom: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-categoria img {
+  width: 100%;
+  height: 250px;
+  display: block;
+  object-fit: cover;
+}
+
+.card-categoria h3 {
+  margin: 15px 0 10px 0;
+  font-size: 1.2em;
+}
+
+.card-categoria:hover {
+  transform: translateY(-5px); /* Eleva un poco la card al pasar el cursor */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+/* 1. Sección contenedora general */
+.productos-populares {
+  width: 100%;
+  padding: 20px 0;
+}
+
+.productos-populares h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* 2. Grid de productos (Esto es lo que faltaba para ponerlas en fila) */
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 300px));
+  gap: 25px;
+  justify-content: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* 3. Tarjeta de producto (<article>) */
+.card-producto {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+}
+
+.card-producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* 4. Enlace superior (Imagen + Título + Precio) */
+.card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  padding-bottom: 10px;
+}
+
+.card-link img {
+  width: 100%;
+  height: 250px;
+  display: block;
+  object-fit: cover;
+}
+
+.card-link h3 {
+  margin: 15px 0 5px 0;
+  font-size: 1.2em;
+}
+
+.card-link .precio {
+  font-weight: bold;
+  font-size: 1.1em;
+  margin: 5px 0 10px 0;
+  color: #111;
+}
+
+/* 5. Zona inferior de botones */
+.card-acciones {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 15px 15px 15px;
+}
+
+/* ESTILOS DEL FOOTER D'SAIMONT */
+.dsaimont-footer {
+  background-color: #050506;
+  color: #e5e7eb;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  padding-top: 60px;
+  border-top: 1px solid #1a1d24;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px 50px 24px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 40px;
+}
+
+.footer-logo {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  color: #ffffff;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.brand-desc {
+  color: #9ca3af;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  max-width: 320px;
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #121418;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: 1px solid #262a33;
+  transition: all 0.2s ease;
+}
+
+.social-btn:hover {
+  background-color: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+}
+
+.col-title {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  color: #ffffff;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #9ca3af;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+.newsletter-text {
+  font-size: 13px;
+  color: #9ca3af;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.newsletter-input {
+  background-color: #121418;
+  border: 1px solid #262a33;
+  color: #ffffff;
+  padding: 12px 14px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  outline: none;
+}
+
+.newsletter-input:focus {
+  border-color: #ffffff;
+}
+
+.newsletter-btn {
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  padding: 12px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.newsletter-btn:hover {
+  opacity: 0.9;
+}
+
+/* BARRA INFERIOR */
+.footer-bottom {
+  border-top: 1px solid #1a1d24;
+  padding: 24px 0;
+  background-color: #020203;
+}
+
+.bottom-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.copyright {
+  font-size: 11px;
+  color: #6b7280;
+  letter-spacing: 0.5px;
+}
+
+.legal-links {
+  margin-left: 12px;
+}
+
+.legal-links a {
+  color: #6b7280;
+  text-decoration: none;
+}
+
+.legal-links a:hover {
+  color: #9ca3af;
+}
+
+.payment-methods {
+  display: flex;
+  gap: 8px;
+}
+
+.payment-methods span {
+  font-size: 10px;
+  font-weight: 700;
+  color: #8a909d;
+  background-color: #121418;
+  border: 1px solid #22252e;
+  padding: 4px 8px;
+  border-radius: 3px;
+  letter-spacing: 1px;
+}
+
+/* RESPONSIVE (MÓVILES) */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .bottom-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* ========================================
+   RESPONSIVE - TABLETS Y PANTALLAS MEDIANAS
+======================================== */
+
+@media (max-width: 1024px) {
+
+  /* HEADER */
+  .header-content {
+    padding: 15px 25px;
+  }
+
+  /* Evitamos el margin fijo que puede descentrar el logo */
+  .DSAIMONT {
+    margin-left: 0;
+    font-size: 28px;
+  }
+
+  /* HERO */
+  .Hero {
+    width: auto;
+    height: 70vh;
+    margin: 20px;
+  }
+
+  .hero-text {
+    left: 25%;
+  }
+
+  /* CATEGORÍAS */
+  .grid-categorias {
+    padding: 0 20px;
+  }
+
+  /* PRODUCTOS */
+  .grid-productos {
+    padding: 0 20px;
+  }
+}
+
+
+/* ========================================
+   RESPONSIVE - CELULARES
+======================================== */
+
+@media (max-width: 768px) {
+
+  /* HEADER */
+  .header-content {
+    padding: 12px 15px;
+    position: relative;
+  }
+
+  /* El bloque vacío puede ocupar espacio innecesario */
+  .espacio {
+    display: none;
+  }
+
+  .DSAIMONT {
+    font-size: 24px;
+    margin: 0;
+  }
+
+  .iconos {
+    gap: 12px;
+    padding: 0;
+  }
+
+  .iconos a img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .top-bar {
+    font-size: 11px;
+    padding: 8px 15px;
+  }
+
+
+  /* NAVEGACIÓN */
+  .navegacion-principal {
+    gap: 12px;
+    padding: 12px 15px;
+    flex-wrap: wrap;
+  }
+
+  .navegacion-principal a {
+    font-size: 14px;
+  }
+
+
+  /* HERO */
+  .Hero {
+    margin: 10px;
+    width: auto;
+    height: 60vh;
+    border-radius: 20px;
+  }
+
+  .hero-text {
+    top: 70%;
+    left: 50%;
+    width: 90%;
+  }
+
+  .hero-text h2 {
+    font-size: 20px;
+  }
+
+  .btn-hero {
+    padding: 10px 18px;
+  }
+
+
+  /* CATEGORÍAS */
+  .categorias-destacadas {
+    padding: 40px 15px;
+    box-sizing: border-box;
+  }
+
+  .grid-categorias {
+    grid-template-columns: 1fr;
+    padding: 0;
+  }
+
+  .card-categoria {
+    max-width: 100%;
+  }
+
+
+  /* PRODUCTOS */
+  .productos-populares {
+    padding: 40px 15px;
+    box-sizing: border-box;
+  }
+
+  .grid-productos {
+    grid-template-columns: 1fr;
+    padding: 0;
+  }
+
+  .card-producto {
+    max-width: 100%;
+  }
+
+
+  /* FOOTER */
+  .dsaimont-footer {
+    padding-top: 40px;
+  }
+
+  .footer-container {
+    padding: 0 20px 40px;
+  }
+
+  .payment-methods {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .copyright {
+    line-height: 1.6;
+  }
+
+  .legal-links {
+    display: block;
+    margin: 10px 0 0;
+  }
+}
+
+
+/* ========================================
+   PANTALLAS MUY PEQUEÑAS
+======================================== */
+
+@media (max-width: 480px) {
+
+  .DSAIMONT {
+    font-size: 20px;
+  }
+
+  .iconos {
+    gap: 8px;
+  }
+
+  .iconos a img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .navegacion-principal {
+    gap: 10px;
+  }
+
+  .navegacion-principal a {
+    font-size: 12px;
+  }
+
+  .Hero {
+    height: 50vh;
+    margin: 8px;
+  }
+
+  .hero-text h2 {
+    font-size: 16px;
+  }
+
+  .btn-hero {
+    font-size: 13px;
+    padding: 9px 15px;
+  }
+
+  .card-categoria img,
+  .card-link img {
+    height: 280px;
+  }
+}
